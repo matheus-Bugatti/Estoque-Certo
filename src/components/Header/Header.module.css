@@ -1,0 +1,116 @@
+.header {
+    background: #0E0F0A;
+    border-bottom: 1px solid #ddd;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 80px;
+    padding-right: 150px;
+    gap: 30px;
+}
+
+/* Logo estilo OLX */
+
+.logo a {
+    color: #F1B812;
+    display: flex;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+    gap: 10px;
+}
+
+.logo {
+    transition: 0.3s;
+}
+
+.logo:hover {
+    transform: rotate(-1.5deg);
+}
+
+/* Barra de busca */
+.searchBar {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 500px;
+    border: 3px solid #F1B812;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.searchBar input {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+.location {
+    border-left: 1px solid #ddd;
+    padding: 0 10px;
+    font-size: 14px;
+    color: #333;
+    display: flex;
+    align-items: center;
+}
+
+.searchBtn {
+    border: none;
+    background: #fff;
+    cursor: pointer;
+    padding: 0 10px;
+    font-size: 16px;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 1rem;
+}
+
+.loginBtn,
+.anunciarBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    white-space: nowrap;
+}
+
+.loginBtn {
+    background-color: #f1f1f1;
+    border: 3px solid #ffffff00;
+    color: #0E0F0A;
+}
+
+.loginBtn:hover {
+    color: #F1B812;
+    border-color: #F1B812;
+}
+
+.anunciarBtn {
+    background-color: #F1B812;
+    border: 3px solid #ffffff00;
+    color: #0E0F0A;
+    gap: 8px;
+}
+
+.anunciarBtn:hover {
+    color: #fff;
+    background-color: #e49012;
+    border: 3px solid #fff
+}
